@@ -1,2 +1,2 @@
-Welcome to the websql wiki!
-[link](https://gitee.com/boy_0214/websql/wikis/Home)
+
+[查看](https://gitee.com/boy_0214/websql/wikis/Home)
