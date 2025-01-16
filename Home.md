@@ -1,2 +1,2 @@
 
-[查看](https://gitee.com/boy_0214/websql/wikis/Home)
+[VIEW](https://gitee.com/boy_0214/websql/wikis/Home)
